@@ -1,37 +1,29 @@
-[![progress-banner](https://backend.codecrafters.io/progress/http-server/9c43161b-426a-4cf6-89ac-6b409b323c61)](https://app.codecrafters.io/users/aradhya-panwar?r=2qF)
+# Java HTTP Server
 
-This is a starting point for Java solutions to the
-["Build Your Own HTTP server" Challenge](https://app.codecrafters.io/courses/http-server/overview).
+## Overview
 
-[HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the
-protocol that powers the web. In this challenge, you'll build a HTTP/1.1 server
-that is capable of serving multiple clients.
+This project is an implementation of an HTTP/1.1 server built from scratch in Java using TCP sockets without using web frameworks.
 
-Along the way you'll learn about TCP servers,
-[HTTP request syntax](https://www.w3.org/Protocols/rfc2616/rfc2616-sec5.html),
-and more.
+## Objectives
 
-**Note**: If you're viewing this repo on GitHub, head over to
-[codecrafters.io](https://codecrafters.io) to try the challenge.
+- Learn TCP socket programming
+- Understand the HTTP/1.1 protocol
+- Build a basic web server from scratch
 
-# Passing the first stage
+## Current Progress
 
-The entry point for your HTTP server implementation is in
-`src/main/java/Main.java`. Study and uncomment the relevant code, and then run
-the command below to execute the tests on our servers:
+- [x] Project setup
+- [ ] TCP Server
+- [ ] HTTP Response
+- [ ] Request Parsing
+- [ ] Routing
+- [ ] Static File Serving
+- [ ] POST Requests
+- [ ] Concurrent Clients
 
-```sh
-codecrafters submit
-```
+## Tech Stack
 
-Time to move on to the next stage!
-
-# Stage 2 & beyond
-
-Note: This section is for stages 2 and beyond.
-
-1. Ensure you have `mvn` installed locally
-1. Run `./your_program.sh` to run your program, which is implemented in
-   `src/main/java/Main.java`.
-1. Run `codecrafters submit` to submit your solution to CodeCrafters. Test
-   output will be streamed to your terminal.
+- Java
+- Maven
+- TCP Sockets
+- HTTP/1.1
